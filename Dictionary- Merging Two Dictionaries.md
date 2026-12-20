@@ -9,10 +9,19 @@ To write a Python program that merges **two dictionaries** and combines their ke
    - The merged result will combine keys from both dictionaries. If a key exists in both, the value from `dict2` will overwrite that from `dict1`.
 3. Call the `merge()` function and print the merged dictionary.
 
-## 🧾 Program
+## 🧾 Program :
+```
+dict1={'Ten': 10,'Twenty': 20,'Thirty': 30} 
+dict2={'Thirty': 30,'Fourty': 40,'Fifty': 50} def 
+merge (dict1,dict2): 
+res={**dict1 , **dict2} return 
+res 
+dict3=merge(dict1,dict2) 
+print(dict3)
+```
+## Output:
+<img width="997" height="192" alt="image" src="https://github.com/user-attachments/assets/438f2887-ca39-475e-9380-ce1f6b41ea8c" />
 
-Add code here
 
-## Output
-
-## Result
+## Result :
+Thus,the program has been executed successfully.
