@@ -10,10 +10,26 @@ To write a Python program that calculates the **area of a circle** based on the 
    Area = pi *r^2 
 4. **Execute the program**: Create an object of the class and call the method with the radius value.
 
-## 🧾 Program
+## 🧾 Program :
+```
+import math
 
-Add code here
+class cse:
+    def mech(self, radius):
+        area = math.pi * radius ** 2
+        print(f"Area of circle: {area:.2f}")
 
-## Output
 
-## Result
+r = float(input())
+
+
+obj = cse()
+obj.mech(r)
+```
+
+## Output:
+<img width="922" height="292" alt="image" src="https://github.com/user-attachments/assets/f6576314-2992-4728-8be8-963ee9139889" />
+
+
+## Result :
+Thus the program executed successfully.
